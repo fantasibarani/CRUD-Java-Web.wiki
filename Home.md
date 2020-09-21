@@ -16,4 +16,5 @@ Berikut Langkah, demi langkah untuk membuat crud suatu project di java web
 6. Kemudian untuk menaruh file html, kita membuatnya di dalam folder src/test/resources/static. Dan buat file dengan nama index.html
 7. Jika terjadi port tidak kebaca, maka masuk ke file application.properties, dan ketik server.port=8081
 8. Untuk file resources, digunakan untuk tempat image,konfigurasi, dll.
- 
+9. Untuk membuat akses request http, maka buat konsep MVC dengan membuat folder Model, Controller, dan View. Untuk request http masuk ke dalam folder controller, dan buat anotasi controller di file javanya.
+
