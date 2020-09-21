@@ -17,4 +17,35 @@ Berikut Langkah, demi langkah untuk membuat crud suatu project di java web
 7. Jika terjadi port tidak kebaca, maka masuk ke file application.properties, dan ketik server.port=8081
 8. Untuk file resources, digunakan untuk tempat image,konfigurasi, dll.
 9. Untuk membuat akses request http, maka buat konsep MVC dengan membuat folder Model, Controller, dan View. Untuk request http masuk ke dalam folder controller, dan buat anotasi controller di file javanya.
+10. Berikut contoh code simple request htttp controller.
+     
+@Controller  
+public class WaktuController {  
+	@GetMapping("/waktu")  
+	@ResponseBody  
+	public String sekarang() {  
+		SimpleDateFormat formatterwaktu = new SimpleDateFormat("EEE,dd MMMM yyyy");  
+		return formatterwaktu.format(new Date());  
+	}  
+	
+
+}  
+Controller : supaya diproses 
+Get Mapping : untuk menghandle url apa. 
+ResponseBody : Membuat outputnya langsung di keluarin tanpa melempar ke file html. Jika tanpa ResponseBody, maka akan meminta html template
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
