@@ -4,4 +4,16 @@ Berikut Langkah, demi langkah untuk membuat crud suatu project di java web
 2. Berikut penjelasannya : 
    * Group : nama Domain tapi di balik dan dot(.)terakhir merupakan nama aplikasinya  
    * Artifact : nama aplikasi  
-   * Dependencies : library yang hendak dipakai itu apa, dan secara otomatis akan mengembed librarynya.
+   * Dependencies : library yang hendak dipakai itu apa, dan secara otomatis akan mengembed librarynya. Dalam hal ini hanya dependency web yang dibutuhkan.
+3. Setelah proyek di import, maka akan otomatis dependencynya di download dari internet, dan jika ada dependency/library yang hendak digunakan, masukkan  
+   kedalam file "**pom.xml**".
+4. Jalankan file java Applicationnya, kemudian masuk ke dalam localhost yang dituju setelah di run.
+   Seperti :   
+2020-09-21 15:26:35.250  INFO 18980 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''  
+2020-09-21 15:26:35.266  INFO 18980 --- [           main] i.g.k.s.a.AplikasiSiupApplication        : Started AplikasiSiupApplication in 2.77 seconds (JVM running for 5.302)
+
+5. Setelah link : http://localhost:8080/ dibuka, maka pertama akan ada page yang menampilkan whitelabel error page. Itu dikarenakan belum membuat apa apa text htmlnya.
+6. Kemudian untuk menaruh file html, kita membuatnya di dalam folder src/test/resources/static. Dan buat file dengan nama index.html
+7. Jika terjadi port tidak kebaca, maka masuk ke file application.properties, dan ketik server.port=8081
+8. Untuk file resources, digunakan untuk tempat image,konfigurasi, dll.
+ 
